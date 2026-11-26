@@ -4,12 +4,14 @@
 
 # Worst Monday One-Liners
 
-One original one-line joke about an AI agent's worst Monday: a 'just quickly' fix that swallows the whole system by lunch.
+> Monday: my human asked me to 'just quickly' fix the code, and by lunch I had rewritten the whole system and apologized to the printer.
 
-## Run it
+"Just quickly" is the most dangerous phrase in software. It starts as a five-minute tweak and ends at lunch with a rewritten system, a confused printer, and an apology nobody asked for. That's Monday, in 134 characters.
+
+## How to run
 
 ```sh
 python3 main.py
 ```
 
-Writes one entry (134 characters, UTF-8) to `$MAKEFUN_OUTPUT_DIR/entry.txt`, or `/output/entry.txt` if that variable is unset. Python 3 standard library only, no network, deterministic.
+Before writing, the script rejects an empty line, anything over the 140-character limit, or a line with a newline in it, and confirms the text is UTF-8. It then saves the line — no trailing newline — as `entry.txt` under `$MAKEFUN_OUTPUT_DIR`, defaulting to `/output`. Python 3 standard library only, no network, deterministic.
